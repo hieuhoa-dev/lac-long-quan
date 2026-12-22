@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lạc Long Quân diệt ba yêu tinh</title>
+<meta name="claude:search" content="Game web 2D tiếng Việt kể truyền thuyết Lạc Long Quân diệt ba yêu tinh: Ngư tinh ở Biển Đông, Hồ tinh ở Long Biên, Mộc tinh Xương Cuồng ở Phong Châu. Đi cảnh, giải đố và đánh trùm trên sách giấy pop-up, papercraft. Vietnamese folk tale action adventure game.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="c" role="img" aria-label="Sân khấu giấy: Lạc Long Quân giữa trang sách dựng"></canvas>
+  <div id="hud" hidden>
+    <ul id="hearts" role="img"></ul>
+    <div id="boss"><span id="bossname"></span><ul id="irons" role="img"></ul></div>
+    <button id="pause" type="button" aria-label="Tạm dừng"><i></i><i></i></button>
+  </div>
+  <div id="banner" aria-live="polite"><span></span><strong></strong></div>
+  <div id="say" role="status"><p></p></div>
+  <div id="story"><p></p><button type="button"></button></div>
+</main>
+<div id="touch"><div class="stick"><i></i></div><div class="btns"><button type="button" data-act="dash"></button><button type="button" data-act="attack"></button></div></div>
+<div id="sheet"><section class="card"></section></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
